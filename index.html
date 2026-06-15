@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TuVecindad - Tu tienda de frutas y verduras frescas y orgánicas directo del campo a tu hogar. Realiza tu pedido y recíbelo hoy mismo.">
+    <title>TuVecindad | Frutas y Verduras Orgánicas y Frescas</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Outfit:wght@300..900&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Header / Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <i data-lucide="leaf" class="logo-icon"></i>
+                <span class="logo-text">Tu<span>Vecindad</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Inicio</a>
+                <a href="#catalog" class="nav-link">Productos</a>
+                <a href="#about" class="nav-link">Nosotros</a>
+                <a href="#faq" class="nav-link">Dudas</a>
+                <a href="#contact" class="nav-link">Contacto</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">
+                    <i data-lucide="moon" class="dark-icon"></i>
+                    <i data-lucide="sun" class="light-icon" style="display: none;"></i>
+                </button>
+                <button class="cart-trigger" id="cart-trigger" aria-label="Ver carrito">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-trigger" id="mobile-menu-trigger" aria-label="Menú principal">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav" id="mobile-nav">
+        <div class="mobile-nav-content">
+            <a href="#hero" class="mobile-link">Inicio</a>
+            <a href="#catalog" class="mobile-link">Productos</a>
+            <a href="#about" class="mobile-link">Nosotros</a>
+            <a href="#faq" class="mobile-link">Dudas</a>
+            <a href="#contact" class="mobile-link">Contacto</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge-organic">
+                    <i data-lucide="sparkles"></i>
+                    <span>100% Orgánico & Natural</span>
+                </div>
+                <h1 class="hero-title">Frescura del campo directo a <span>tu hogar</span></h1>
+                <p class="hero-description">En <strong>TuVecindad</strong> seleccionamos las mejores frutas y verduras de agricultores locales para garantizar la máxima frescura y sabor en tu mesa. ¡Haz tu pedido hoy!</p>
+                <div class="hero-actions">
+                    <a href="#catalog" class="btn btn-primary">
+                        <span>Ver Catálogo</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#about" class="btn btn-secondary">Conócenos</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">+1500</span>
+                        <span class="stat-label">Clientes Felices</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Garantía Frescura</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">&lt; 3h</span>
+                        <span class="stat-label">Entrega Rápida</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <img src="assets/hero_fresh.png" alt="Mesa rústica con frutas y verduras frescas de TuVecindad" class="hero-img">
+                <div class="hero-floating-card card-1">
+                    <i data-lucide="truck"></i>
+                    <div>
+                        <h4>Envío Gratis</h4>
+                        <p>En compras mayores a $25</p>
+                    </div>
+                </div>
+                <div class="hero-floating-card card-2">
+                    <i data-lucide="award"></i>
+                    <div>
+                        <h4>Premium</h4>
+                        <p>Calidad de exportación</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="section-container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i data-lucide="sprout"></i>
+                    </div>
+                    <h3>Cosecha Local</h3>
+                    <p>Apoyamos a los pequeños agricultores de nuestra región para traerte lo mejor.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <h3>Pedidos Express</h3>
+                    <p>¿Lo necesitas hoy? Hacemos entregas el mismo día para pedidos antes del mediodía.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>Calidad Garantizada</h3>
+                    <p>Si algún producto no cumple con tus expectativas de frescura, te lo cambiamos sin costo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i data-lucide="smile"></i>
+                    </div>
+                    <h3>Precios de Amigos</h3>
+                    <p>Frescura premium a precios accesibles para toda la vecindad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="catalog-section" id="catalog">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Nuestro Catálogo Fresco</h2>
+                <p class="section-subtitle">Elige tus favoritos de temporada y agrégalos a tu carrito.</p>
+            </div>
+
+            <!-- Search and Filter controls -->
+            <div class="catalog-controls">
+                <div class="search-box">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" id="search-input" placeholder="Buscar manzana, aguacate, zanahoria...">
+                    <button id="clear-search" class="clear-search" aria-label="Limpiar búsqueda">
+                        <i data-lucide="x"></i>
+                    </button>
+                </div>
+
+                <div class="category-filters" id="category-filters">
+                    <button class="filter-btn active" data-category="all">Todos</button>
+                    <button class="filter-btn" data-category="frutas">Frutas</button>
+                    <button class="filter-btn" data-category="verduras">Verduras</button>
+                    <button class="filter-btn" data-category="canastas">Combos y Canastas</button>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be generated dynamically by app.js -->
+            </div>
+            
+            <!-- No results message -->
+            <div class="no-results" id="no-results" style="display: none;">
+                <i data-lucide="search-code"></i>
+                <h3>No encontramos productos</h3>
+                <p>Intenta buscando con otros términos o cambia la categoría de filtro.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Banner Section -->
+    <section class="promo-section">
+        <div class="section-container">
+            <div class="promo-card">
+                <div class="promo-image">
+                    <img src="assets/basket_organic.png" alt="Canasta familiar de frutas y verduras frescas de TuVecindad">
+                </div>
+                <div class="promo-content">
+                    <span class="promo-tag">SÚPER COMBO DE LA SEMANA</span>
+                    <h2>Canasta Familiar Orgánica</h2>
+                    <p>Lleva una variedad balanceada de 10 variedades de frutas y verduras frescas de temporada. Ideal para alimentar de forma saludable a tu familia durante toda la semana.</p>
+                    <div class="promo-price-wrapper">
+                        <span class="promo-old-price">$30.000</span>
+                        <span class="promo-price">$24.900 <span class="price-unit">/ unidad</span></span>
+                    </div>
+                    <button class="btn btn-secondary-white add-promo-btn" data-product-id="combo-familiar">
+                        <i data-lucide="shopping-cart"></i>
+                        <span>Agregar al Carrito</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">Sembrando confianza en <span>tu vecindad</span></h2>
+                    <p>En <strong>TuVecindad</strong>, creemos que comer saludable no debería ser un lujo ni un dolor de cabeza. Nacimos con el propósito de conectar directamente a las familias de nuestro vecindario con el campo, eliminando intermediarios innecesarios.</p>
+                    <p>Esto nos permite garantizar dos cosas fundamentales: <strong>el pago justo</strong> a nuestros campesinos locales y **la frescura insuperable** de los alimentos que llegan a tu cocina. Cada manzana, lechuga o aguacate es seleccionado rigurosamente a mano el mismo día de tu entrega.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feat-item">
+                            <i data-lucide="heart"></i>
+                            <div>
+                                <h4>Seleccionado con Amor</h4>
+                                <p>Revisamos pieza por pieza para asegurar que recibas solo lo mejor.</p>
+                            </div>
+                        </div>
+                        <div class="about-feat-item">
+                            <i data-lucide="leaf"></i>
+                            <div>
+                                <h4>Empaques Eco-Amigables</h4>
+                                <p>Utilizamos bolsas de papel y canastillas retornables para proteger el planeta.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image-wrapper">
+                    <img src="assets/about_farm.png" alt="Campo de cultivo orgánico donde provienen los alimentos de TuVecindad" class="about-img">
+                    <div class="experience-badge">
+                        <span class="exp-years">5+</span>
+                        <span class="exp-text">Años Cuidando de ti</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="faq-section" id="faq">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Preguntas Frecuentes</h2>
+                <p class="section-subtitle">Resolvemos tus inquietudes para que compres con total tranquilidad.</p>
+            </div>
+
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cómo realizo mi pedido en la web?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Es muy sencillo: navega por nuestro catálogo, añade las frutas y verduras que deseas a tu carrito, dale clic a "Realizar Pedido" para completar tus datos de envío, y el sistema te redirigirá a WhatsApp con el desglose de tu compra para coordinar la entrega y el pago.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cuáles son los métodos de pago disponibles?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Aceptamos pago contra entrega en efectivo, transferencias bancarias (Nequi, Daviplata, Bancolombia) y pagos con tarjeta de crédito/débito coordinados a través de un enlace de pago seguro una vez confirmemos tu pedido por WhatsApp.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cuánto cuesta el envío y a qué zonas entregan?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>El costo de envío estándar es de $3.000 para nuestra zona de cobertura habitual. ¡El envío es completamente GRATIS por compras superiores a $25.000! Entregamos en toda la zona urbana del municipio; puedes consultarnos tu dirección específica al confirmar por WhatsApp.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Qué pasa si un producto no llega fresco?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nuestra prioridad es tu satisfacción. Si alguna fruta o verdura no llega en perfectas condiciones de frescura, repórtalo en un plazo de 24 horas y te enviaremos un reemplazo sin costo adicional o te reembolsaremos el valor de ese producto.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="section-container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">¡Hablemos de frescura!</h2>
+                    <p>¿Tienes un pedido especial, deseas cotizar para tu restaurante o negocio, o tienes alguna duda? Déjanos un mensaje o contáctanos directamente.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <i data-lucide="phone"></i>
+                            <div>
+                                <h4>Teléfono / WhatsApp</h4>
+                                <p><a href="https://wa.me/573000000000" target="_blank" rel="noopener">+57 300 000 0000</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i data-lucide="mail"></i>
+                            <div>
+                                <h4>Correo Electrónico</h4>
+                                <p><a href="mailto:hola@tuvecindad.com">hola@tuvecindad.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i data-lucide="map-pin"></i>
+                            <div>
+                                <h4>Ubicación de Despacho</h4>
+                                <p>Calle 45 #12-34, Vecindario Saludable</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i data-lucide="calendar"></i>
+                            <div>
+                                <h4>Horario de Atención</h4>
+                                <p>Lunes a Sábado: 7:00 AM - 6:00 PM<br>Domingos: 8:00 AM - 2:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form id="contact-form" class="contact-form">
+                        <h3>Envíanos un mensaje</h3>
+                        <div class="form-group">
+                            <label for="contact-name">Nombre Completo</label>
+                            <input type="text" id="contact-name" name="name" required placeholder="Ej. Juan Pérez">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Correo Electrónico</label>
+                            <input type="email" id="contact-email" name="email" required placeholder="Ej. juan@correo.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Mensaje o Pedido Especial</label>
+                            <textarea id="contact-message" name="message" rows="4" required placeholder="Escribe aquí tu consulta..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i data-lucide="leaf" class="logo-icon"></i>
+                        <span class="logo-text">Tu<span>Vecindad</span></span>
+                    </a>
+                    <p>Llevamos lo mejor y más fresco del campo directamente a la puerta de tu hogar. ¡Apoya el comercio local y come saludable!</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="https://wa.me/573000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-grid">
+                    <div class="footer-col">
+                        <h4>Enlaces Rápidos</h4>
+                        <ul>
+                            <li><a href="#hero">Inicio</a></li>
+                            <li><a href="#catalog">Productos</a></li>
+                            <li><a href="#about">Nosotros</a></li>
+                            <li><a href="#faq">Dudas Frecuentes</a></li>
+                            <li><a href="#contact">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Categorías</h4>
+                        <ul>
+                            <li><a href="#catalog" class="footer-cat-link" data-cat="frutas">Frutas Frescas</a></li>
+                            <li><a href="#catalog" class="footer-cat-link" data-cat="verduras">Verduras y Hortalizas</a></li>
+                            <li><a href="#catalog" class="footer-cat-link" data-cat="canastas">Combos Especiales</a></li>
+                            <li><a href="#catalog" class="footer-cat-link" data-cat="all">Todos los Productos</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Newsletter</h4>
+                        <p>Inscríbete para recibir ofertas del vecindario y tips de alimentación.</p>
+                        <form id="newsletter-form" class="newsletter-form">
+                            <input type="email" placeholder="Tu correo electrónico" required aria-label="Correo para boletín">
+                            <button type="submit" aria-label="Suscribirse"><i data-lucide="send"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 TuVecindad. Todos los derechos reservados. Diseñado con amor para nuestra vecindad.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer Overlay -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3><i data-lucide="shopping-cart"></i> Tu Carrito</h3>
+            <button class="close-cart" id="close-cart" aria-label="Cerrar carrito">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+
+        <div class="cart-items" id="cart-items-container">
+            <!-- Dynamic Cart Items go here -->
+            <div class="cart-empty" id="cart-empty">
+                <i data-lucide="shopping-bag" class="empty-icon"></i>
+                <p>Tu carrito está vacío.</p>
+                <a href="#catalog" class="btn btn-primary btn-sm close-cart-link">Explorar Catálogo</a>
+            </div>
+        </div>
+
+        <div class="cart-summary" id="cart-summary" style="display: none;">
+            <div class="summary-row">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">$0</span>
+            </div>
+            <div class="summary-row">
+                <span>Envío:</span>
+                <span id="cart-shipping">$0</span>
+            </div>
+            <div class="summary-row total-row">
+                <span>Total:</span>
+                <span id="cart-total">$0</span>
+            </div>
+            <p class="shipping-info-alert" id="shipping-info-alert">¡Agrega $25.000 para tener envío GRATIS!</p>
+            <p class="shipping-free-alert" id="shipping-free-alert" style="display: none;">¡Felicidades! Tienes envío gratis.</p>
+            
+            <button class="btn btn-primary btn-block" id="checkout-btn">
+                <span>Realizar Pedido por WhatsApp</span>
+                <i data-lucide="message-square"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal Overlay -->
+    <div class="modal-overlay" id="checkout-modal-overlay"></div>
+    <!-- Checkout Form Modal -->
+    <div class="checkout-modal" id="checkout-modal">
+        <div class="modal-header">
+            <h3><i data-lucide="clipboard-list"></i> Datos para tu Despacho</h3>
+            <button class="close-modal" id="close-modal" aria-label="Cerrar formulario">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <form id="checkout-form" class="checkout-form">
+            <div class="form-group">
+                <label for="cust-name">Nombre y Apellido *</label>
+                <input type="text" id="cust-name" required placeholder="Ej. Ana María Gómez">
+            </div>
+            <div class="form-group">
+                <label for="cust-phone">Teléfono de Contacto (WhatsApp) *</label>
+                <input type="tel" id="cust-phone" required placeholder="Ej. 300 123 4567">
+            </div>
+            <div class="form-group">
+                <label for="cust-address">Dirección de Entrega *</label>
+                <input type="text" id="cust-address" required placeholder="Ej. Carrera 15 #50-20 Apto 402">
+            </div>
+            <div class="form-group">
+                <label for="cust-payment">Método de Pago Preferido *</label>
+                <select id="cust-payment" required>
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="efectivo">Efectivo contra entrega</option>
+                    <option value="transferencia">Transferencia (Nequi / Daviplata / Bancolombia)</option>
+                    <option value="link">Enlace de pago (Tarjeta Crédito/Débito)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="cust-notes">Instrucciones o Notas Adicionales (Opcional)</label>
+                <textarea id="cust-notes" rows="2" placeholder="Ej. Dejar en portería, llevar cambio de billete de $50.000..."></textarea>
+            </div>
+            
+            <div class="modal-actions">
+                <button type="button" class="btn btn-secondary" id="cancel-checkout">Cancelar</button>
+                <button type="submit" class="btn btn-primary">
+                    <span>Enviar Pedido</span>
+                    <i data-lucide="send"></i>
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
